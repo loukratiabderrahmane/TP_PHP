@@ -1,6 +1,8 @@
 # Configuration de la base de données
-**/connexion.php
+/TP1_Formulaire/connexion.php
 .env
+
+/TP2_Chat/database.php
 
 # Fichiers temporaires
 *.log
