@@ -1,0 +1,8 @@
+# Configuration de la base de données
+**/connexion.php
+.env
+
+# Fichiers temporaires
+*.log
+.DS_Store
+Thumbs.db
